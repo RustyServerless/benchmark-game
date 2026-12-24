@@ -1,5 +1,11 @@
 version: 0.2
 
+env:
+  variables:
+    # Skips AWS-LC's CPU jitter entropy collection, which otherwise adds ~500ms to Lambda cold starts.
+    # See https://github.com/RustyServerless/awssdk-instrumentation#cold-start-performance
+    AWS_LC_SYS_NO_JITTER_ENTROPY: "1"
+
 phases:
   install:
     runtime-versions:

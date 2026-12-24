@@ -10,7 +10,7 @@ license = "MIT"
 
 [workspace.dependencies]
 lambda-appsync = { version = "0.11.0", features = ["env_logger"] }
-dynamodb-facade = "0.2"
+dynamodb-facade = "0.3"
 
 lambda_runtime = "1"
 aws-config = { version = "1", features = ["behavior-version-latest"] }

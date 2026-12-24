@@ -900,9 +900,9 @@ checksum = "92773504d58c093f6de2459af4af33faa518c13451eb8f2b5698ed3d36e7c813"
 
 [[package]]
 name = "dynamodb-facade"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "76b1c94f25ba245b6b960829c0701d3b47c52eef50061e28b2c29975baef9a77"
+checksum = "bfefc56a5cabdfaabc78722851b3ea25e142c7f784ee17d0b96b041530d245de"
 dependencies = [
  "async-stream",
  "aws-sdk-dynamodb",
